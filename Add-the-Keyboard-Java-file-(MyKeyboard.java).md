@@ -86,6 +86,8 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
             String value = keyValues.get(v.getId());
             inputConnection.commitText(value, 1);
         }
+        // close keyboard
+        //this.setVisibility(INVISIBLE);
     }
 
     // Delete all characters
