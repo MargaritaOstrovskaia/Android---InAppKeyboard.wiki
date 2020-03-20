@@ -64,4 +64,4 @@ Add a layout file to `res/layout` folder: `keyboard.xml`
 
 </merge>
 ```
-Next: [Add custom keyboard to activity_main.xml](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout)
+Next: [Add custom keyboard to activity_main.xml](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout-(activity_main.xml))
