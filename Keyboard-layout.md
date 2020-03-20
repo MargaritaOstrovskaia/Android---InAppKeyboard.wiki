@@ -19,14 +19,19 @@ Add a layout file to `res/layout` folder: `keyboard.xml`
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="1"/>
+
+            //-------------skipped extra code-------------//
+
             <Button
-                android:id="@+id/button_2"
+                android:id="@+id/button_5"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="2"/>
+                android:text="5"/>
 
         </LinearLayout>
+
+        //-------------skipped extra code-------------//
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -59,3 +64,4 @@ Add a layout file to `res/layout` folder: `keyboard.xml`
 
 </merge>
 ```
+Next: [Add custom keyboard to activity_main.xml](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout)
