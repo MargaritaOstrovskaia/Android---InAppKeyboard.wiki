@@ -1,4 +1,4 @@
-Previous:[Create Activity layout](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout-(activity_main.xml))
+Previous: [Create Activity layout](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout-(activity_main.xml))
 
 <br>Add a new Java file called `MyKeyboard.java`.</br>
 <br>This custom keyboard view uses an `InputConnection`, which mimics the way a system keyboard communicates with an `EditText`.</br>
@@ -106,4 +106,4 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
     }
 }
 ```
-Next:
+Next: [Point the keyboard to the EditText](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Point-the-keyboard-to-the-EditText-(MainActivity.java))
