@@ -54,7 +54,6 @@ public class MainActivity extends AppCompatActivity {
         layout.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                //Toast.makeText(getApplicationContext(),"Click", Toast.LENGTH_SHORT).show();
                 hideSystemKeyboard(v);
                 keyboard.setVisibility(View.INVISIBLE);
             }
