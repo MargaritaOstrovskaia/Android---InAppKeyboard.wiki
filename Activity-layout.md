@@ -1,3 +1,5 @@
+Previous: [putting all of our keyboard code into a single view](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Keyboard-layout)
+
 It's call custom keyboard
 ```xml
     <com.ostrov.inappkeyboard.MyKeyboard
@@ -38,4 +40,4 @@ Add custom keyboard to activity_main.xml
 
 </RelativeLayout>
 ```
-Next: putting all of our keyboard code into a single view
+Next: 
