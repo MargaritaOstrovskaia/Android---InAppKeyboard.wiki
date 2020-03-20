@@ -18,13 +18,6 @@ public class MainActivity extends AppCompatActivity {
         InputConnection ic = editTextSoft.onCreateInputConnection(new EditorInfo());
         keyboard.setInputConnection(ic);
         keyboard.setVisibility(View.INVISIBLE);
-        keyboard.setOnKeyListener(new View.OnKeyListener() {
-            @Override
-            public boolean onKey(View v, int keyCode, KeyEvent event) {
-                hideSystemKeyboard(v);
-                return false;
-            }
-        });
 
         editTextSoft.setOnFocusChangeListener(new View.OnFocusChangeListener() {
             @Override
