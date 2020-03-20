@@ -89,9 +89,12 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
 
     // Delete all characters
     private void clear() {
-        CharSequence currentText = inputConnection.getExtractedText(new ExtractedTextRequest(), 0).text;
-        CharSequence beforeCursorText = inputConnection.getTextBeforeCursor(currentText.length(), 0);
-        CharSequence afterCursorText = inputConnection.getTextAfterCursor(currentText.length(), 0);
+        CharSequence currentText = inputConnection
+                .getExtractedText(new ExtractedTextRequest(), 0).text;
+        CharSequence beforeCursorText = inputConnection
+                .getTextBeforeCursor(currentText.length(), 0);
+        CharSequence afterCursorText = inputConnection
+                .getTextAfterCursor(currentText.length(), 0);
         inputConnection.deleteSurroundingText(beforeCursorText.length(), afterCursorText.length());
     }
 
