@@ -1,6 +1,6 @@
-Previous: [putting all of our keyboard code into a single view](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Keyboard-layout)
+Previous: [putting all of our keyboard code into a single view](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Keyboard-layout-(keyboard.xml))
 
-It's call custom keyboard
+It take custom keyboard code from `keyboard.xml`
 ```xml
     <com.ostrov.inappkeyboard.MyKeyboard
         android:id="@+id/keyboard"
