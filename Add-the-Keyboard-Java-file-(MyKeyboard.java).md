@@ -1,5 +1,5 @@
-Previous:[Activity layout](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout-(activity_main.xml))
-Add a new Java file called `MyKeyboard.java`.
+Previous:[Create Activity layout](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Activity-layout-(activity_main.xml))
+<br>Add a new Java file called `MyKeyboard.java`.</br>
 <br>This custom keyboard view uses an `InputConnection`, which mimics the way a system keyboard communicates with an `EditText`.</br>
 
 `MyKeyboard.java`
@@ -23,14 +23,7 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
     // keyboard keys (buttons)
     private Button mButton1;
     private Button mButton2;
-    private Button mButton3;
-    private Button mButton4;
-    private Button mButton5;
-    private Button mButton6;
-    private Button mButton7;
-    private Button mButton8;
-    private Button mButton9;
-    private Button mButton0;
+    //-------------skipped extra code-------------//
     private Button mButtonDelete;
     private Button mButtonEnter;
     private Button mButtonClear;
@@ -48,14 +41,7 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
         LayoutInflater.from(context).inflate(R.layout.keyboard, this, true);
         mButton1 = (Button) findViewById(R.id.button_1);
         mButton2 = (Button) findViewById(R.id.button_2);
-        mButton3 = (Button) findViewById(R.id.button_3);
-        mButton4 = (Button) findViewById(R.id.button_4);
-        mButton5 = (Button) findViewById(R.id.button_5);
-        mButton6 = (Button) findViewById(R.id.button_6);
-        mButton7 = (Button) findViewById(R.id.button_7);
-        mButton8 = (Button) findViewById(R.id.button_8);
-        mButton9 = (Button) findViewById(R.id.button_9);
-        mButton0 = (Button) findViewById(R.id.button_0);
+        //-------------skipped extra code-------------//
         mButtonDelete = (Button) findViewById(R.id.button_delete);
         mButtonEnter = (Button) findViewById(R.id.button_enter);
         mButtonClear = (Button) findViewById(R.id.button_clear);
@@ -63,14 +49,7 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
         // set button click listeners
         mButton1.setOnClickListener(this);
         mButton2.setOnClickListener(this);
-        mButton3.setOnClickListener(this);
-        mButton4.setOnClickListener(this);
-        mButton5.setOnClickListener(this);
-        mButton6.setOnClickListener(this);
-        mButton7.setOnClickListener(this);
-        mButton8.setOnClickListener(this);
-        mButton9.setOnClickListener(this);
-        mButton0.setOnClickListener(this);
+        //-------------skipped extra code-------------//
         mButtonDelete.setOnClickListener(this);
         mButtonEnter.setOnClickListener(this);
         mButtonClear.setOnClickListener(this);
@@ -78,14 +57,7 @@ public class MyKeyboard extends LinearLayout implements View.OnClickListener {
         // map buttons IDs to input strings
         keyValues.put(R.id.button_1, "1");
         keyValues.put(R.id.button_2, "2");
-        keyValues.put(R.id.button_3, "3");
-        keyValues.put(R.id.button_4, "4");
-        keyValues.put(R.id.button_5, "5");
-        keyValues.put(R.id.button_6, "6");
-        keyValues.put(R.id.button_7, "7");
-        keyValues.put(R.id.button_8, "8");
-        keyValues.put(R.id.button_9, "9");
-        keyValues.put(R.id.button_0, "0");
+        //-------------skipped extra code-------------//
         keyValues.put(R.id.button_enter, "\n");
     }
 
