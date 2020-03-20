@@ -40,4 +40,4 @@ Add custom keyboard to activity_main.xml
 
 </RelativeLayout>
 ```
-Next: 
+Next: [Add the Keyboard Java file](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Add-the-Keyboard-Java-file-(MyKeyboard.java))
