@@ -19,3 +19,9 @@ Then in onCreate() of MainActivity, you will have to do the following:
       }
    });
 ```
+```java
+public void hideSystemKeyboard(View view){
+        InputMethodManager imm =(InputMethodManager)getSystemService(Context.INPUT_METHOD_SERVICE);
+        imm.hideSoftInputFromWindow(view.getWindowToken(), 0);
+    }
+```
