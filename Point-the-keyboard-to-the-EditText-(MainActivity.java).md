@@ -1,4 +1,4 @@
-Previous: [Add the Keyboard Java file](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Add-the-Keyboard-Java-file-(MyKeyboard.java))
+Previous: [Add the Keyboard Java file](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/Add-the-Keyboard-Java-file-(MyKeyboard.java))
 
 For system keyboards, Android uses an `InputMethodManager` to point the keyboard to the focused `EditText`. In this example, the activity will take its place by providing the link from the `EditText` to our custom keyboard to.
 
@@ -41,5 +41,5 @@ Add in `onCreate` method:
 
 [Hide keyboard when you click on empty activity area](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Click-event-on-empty-activity-area)
 
-Full `MainActivity.java` file [here](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/MainActivity.java)
+Full `MainActivity.java` file [here](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/MainActivity.java)
 
