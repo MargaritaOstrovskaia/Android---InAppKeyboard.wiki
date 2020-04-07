@@ -37,9 +37,9 @@ Add in `onCreate` method:
             }
         });
 ```
-[How hide/show system keyboard](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Hide-Show-system-Keyboard)
+[How hide/show system keyboard](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/Hide-Show-system-Keyboard)
 
-[Hide keyboard when you click on empty activity area](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Click-event-on-empty-activity-area)
+[Hide keyboard when you click on empty activity area](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/Click-event-on-empty-activity-area)
 
 Full `MainActivity.java` file [here](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/MainActivity.java)
 
