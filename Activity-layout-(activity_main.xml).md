@@ -1,4 +1,4 @@
-Previous: [putting all of our keyboard code into a single view](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Keyboard-layout-(keyboard.xml))
+Previous: [putting all of our keyboard code into a single view](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/Keyboard-layout-(keyboard.xml))
 
 It take custom keyboard code from `keyboard.xml`
 ```xml
@@ -40,4 +40,4 @@ Add custom keyboard to activity_main.xml
 
 </RelativeLayout>
 ```
-Next: [Add the Keyboard Java file](https://github.com/MargaritaOstrovskaia/InAppKeyboard/wiki/Add-the-Keyboard-Java-file-(MyKeyboard.java))
+Next: [Add the Keyboard Java file](https://github.com/MargaritaOstrovskaia/Android---InAppKeyboard/wiki/Add-the-Keyboard-Java-file-(MyKeyboard.java))
